@@ -1,0 +1,19 @@
+FERNANDO SOLUÇÕES INTELIGENTES
+
+Arquivos do site:
+- index.html: estrutura da página
+- style.css: aparência, cores, animações e responsividade
+- script.js: constelação, carrossel, som opcional e formulário
+- assets/automacao-globo.jpg: imagem usada no globo SMART BUSINESS
+- assets/constelacao-brasil.jpg: imagem de referência/fundo do projeto
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Crie um repositório novo no GitHub.
+2. Envie index.html, style.css, script.js e a pasta assets mantendo a estrutura.
+3. Em Settings > Pages, selecione Deploy from a branch, branch main e pasta /(root).
+4. Salve e aguarde a publicação.
+
+CONFIGURAÇÃO PENDENTE
+No arquivo script.js, procure WHATSAPP_NUMBER e substitua SEU_NUMERO_AQUI pelo número comercial com código do país e DDD, somente números.
+
+O botão de som é opcional e só toca após interação do visitante. Os elementos visuais de pedidos/estados são ilustrativos, não representam pedidos reais.
