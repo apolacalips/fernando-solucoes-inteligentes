@@ -1,7 +1,7 @@
 
 /* CONFIGURAÇÃO: substitua pelo WhatsApp comercial com código do país e DDD, somente números.
    Exemplo de formato: 5561999999999. Não deixe o exemplo como número real. */
-const WHATSAPP_NUMBER = "SEU_NUMERO_AQUI";
+const WHATSAPP_NUMBER = "5561981261223";
 document.getElementById('year').textContent=new Date().getFullYear();
 
 // Constelação animada de fundo
@@ -18,9 +18,6 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 const slides=document.getElementById('slides'),dots=[...document.querySelectorAll('.dot')];let index=0,timer;
 function go(n){index=(n+3)%3;slides.style.transform=`translateX(-${index*100}%)`;dots.forEach((d,i)=>d.classList.toggle('active',i===index));}
 function restart(){clearInterval(timer);timer=setInterval(()=>go(index+1),6000)}dots.forEach((d,i)=>d.addEventListener('click',()=>{go(i);restart()}));document.getElementById('prev').onclick=()=>{go(index-1);restart()};document.getElementById('next').onclick=()=>{go(index+1);restart()};restart();
-
-// Som discreto opcional: só toca após clique do visitante
-let audioOn=false,audioCtx=null;document.getElementById('soundToggle').addEventListener('click',()=>{audioOn=!audioOn;document.getElementById('soundToggle').textContent=audioOn?'♫ ON':'♫';if(audioOn){try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const notes=[660,880,990];notes.forEach((freq,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,audioCtx.currentTime+i*.11);g.gain.exponentialRampToValueAtTime(.018,audioCtx.currentTime+i*.11+.025);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+i*.11+.22);o.connect(g);g.connect(audioCtx.destination);o.start(audioCtx.currentTime+i*.11);o.stop(audioCtx.currentTime+i*.11+.23)})}catch(e){}}});
 
 // Formulário: prepara texto; exige configurar número oficial antes de abrir WhatsApp
 document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const msg=`Olá! Vim pelo site Fernando Soluções Inteligentes.%0A%0ANome: ${encodeURIComponent(f.get('nome')||'')}%0AEmpresa: ${encodeURIComponent(f.get('empresa')||'')}%0ASegmento: ${encodeURIComponent(f.get('segmento')||'')}%0AInteresse: ${encodeURIComponent(f.get('interesse')||'Não informado')}%0AMensagem: ${encodeURIComponent(f.get('mensagem')||'')}`;if(!/^\d{12,15}$/.test(WHATSAPP_NUMBER)){alert('O formulário está pronto. Para ativar o envio pelo WhatsApp, configure primeiro o número comercial no início do código (WHATSAPP_NUMBER).');return;}window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,'_blank','noopener');});

@@ -1,19 +1,19 @@
 FERNANDO SOLUÇÕES INTELIGENTES
+Pacote atualizado com efeitos avançados no globo SMART BUSINESS.
 
-Arquivos do site:
-- index.html: estrutura da página
-- style.css: aparência, cores, animações e responsividade
-- script.js: constelação, carrossel, som opcional e formulário
-- assets/automacao-globo.jpg: imagem usada no globo SMART BUSINESS
-- assets/constelacao-brasil.jpg: imagem de referência/fundo do projeto
+Arquivos:
+- index.html: página principal
+- style.css: estilos gerais
+- script.js: constelação de fundo, carrossel e formulário
+- orb-fx.css / orb-fx.js: animações do globo, rede de ícones, pulsos, anéis, faíscas e som opcional
+- assets/: imagens usadas pelo site
 
-PUBLICAÇÃO NO GITHUB PAGES
-1. Crie um repositório novo no GitHub.
-2. Envie index.html, style.css, script.js e a pasta assets mantendo a estrutura.
-3. Em Settings > Pages, selecione Deploy from a branch, branch main e pasta /(root).
-4. Salve e aguarde a publicação.
+PUBLICAÇÃO NO GITHUB PAGES:
+1. Extraia o ZIP.
+2. Envie o conteúdo da pasta fernando-solucoes-inteligentes para a raiz do repositório.
+3. Confirme que index.html está na raiz.
+4. Em Settings > Pages, selecione Deploy from a branch e a branch main / root.
 
-CONFIGURAÇÃO PENDENTE
-No arquivo script.js, procure WHATSAPP_NUMBER e substitua SEU_NUMERO_AQUI pelo número comercial com código do país e DDD, somente números.
-
-O botão de som é opcional e só toca após interação do visitante. Os elementos visuais de pedidos/estados são ilustrativos, não representam pedidos reais.
+O som começa desligado e só funciona depois de o visitante ativar.
+Os efeitos e balões de estados são demonstrativos; não representam pedidos reais.
+O formulário WhatsApp ainda depende da configuração do número comercial em script.js.
